@@ -14,13 +14,14 @@ main/tft/
 ├── tft_interface.c/.h     # Communication with grblHAL
 ├── tft_sd.c/.h            # SD card listing, job file access, Frame, resume from line
 ├── tft_macros.c/.h        # $450-$455 macro settings and runner
+├── tft_settings.c/.h      # $456-$457 brightness and touch beep settings
 ├── tft_driver.cpp/.h      # TFT_eSPI wrapper
 ├── tft_touch.cpp/.h       # XPT2046 touch and calibration
 ├── lvgl_init.cpp/.h       # LVGL initialization
 ├── ui_state.c/.h          # Cached machine state for the UI
 ├── ui_screen_manager.c/.h # Screen registration and switching
 ├── ui_widgets.c/.h        # Reusable LVGL widgets
-├── screens/               # main, jog, files, job, macros, calibrate
+├── screens/               # main, jog, files, job, macros, settings, calibrate
 └── lib/                   # LVGL v6.1.2 and TFT_eSPI submodules
 ```
 

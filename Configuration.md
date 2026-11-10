@@ -39,9 +39,10 @@ Defaults for the MKS DLC32 v2.0/v2.1 with the MKS TS35 display live in `tft_conf
 
 | Define | Default | Notes |
 |---|---|---|
-| `TFT_BEEP_ENABLE` | 1 | Click on each touch |
+| `TFT_BEEP_ENABLE` | 1 | Builds in the touch click, and its default for `$457` |
 | `TFT_BEEP_MS` | 20 | Click length, ms |
 | `TFT_BEEP_PIN` | `I2SO(7)` | Shift register bit on the DLC32 |
+| `TFT_BRIGHTNESS` | 100 | Default backlight in percent, for `$456`. See [[Settings]] |
 | `TFT_DEBUG` | 0 | Logs touches, clicks and commands as `[MSG:TFT ...]` |
 
 ## Jog

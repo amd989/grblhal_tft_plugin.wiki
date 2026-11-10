@@ -14,7 +14,8 @@ A touchscreen user interface for [grblHAL](https://github.com/grblHAL) on the ES
 - Six macro buttons, set with `$450`-`$455`
 - CNC and laser: the same firmware adapts to laser mode (`$32=1`)
 - Wi-Fi or Ethernet status with the IP address on the main screen
-- Touch calibration (`$TFTCAL`), saved across resets, and a click on each touch
+- Settings screen: brightness, touch beep, touch calibration, network and version info
+- Touch calibration (`$TFTCAL` or Settings), saved across resets, and a click on each touch
 
 ## Hardware
 
@@ -37,6 +38,7 @@ A touchscreen user interface for [grblHAL](https://github.com/grblHAL) on the ES
 - [[Running Jobs]]: SD card files, the job screen, Frame, resume from line
 - [[Tool Changes]]: M6 prompt and toolsetter measurement
 - [[Macros]]
+- [[Settings]]: brightness (`$456`), touch beep (`$457`), calibration, info
 - [[Laser Mode]]: Laser button, framing with the laser, settings to check
 - [[Touch Calibration]]
 - [[Network and WebUI]]
