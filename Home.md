@@ -1,1 +1,50 @@
-Welcome to the grblhal_tft_plugin wiki!
+# grblHAL TFT Touchscreen Plugin
+
+A touchscreen user interface for [grblHAL](https://github.com/grblHAL) on the ESP32, built on LVGL and TFT_eSPI. It is developed and tested on the MKS DLC32 v2.0/v2.1 with the MKS TS35 display.
+
+## Features
+
+- Machine state with the alarm reason, work and machine position, Home, Unlock, Hold, Reset
+- Jogging, set work zero, go to zero, spindle on/off
+- Z probe with a touch plate, tool length measurement on a toolsetter
+- SD card file browser and job screen: progress, elapsed time, feed and spindle overrides, hold and stop
+- Frame: trace the outline of a file's X/Y moves before running it
+- Wi-Fi or Ethernet status with the IP address on the main screen
+- Touch calibration (`$TFTCAL`), saved across resets, and a click on each touch
+
+## Hardware
+
+- ESP32 running the [grblHAL ESP32 driver](https://github.com/grblHAL/ESP32)
+- ST7796 (or compatible) TFT display
+- XPT2046 (or compatible) touch controller
+- Recommended: MKS DLC32 v2.0/v2.1 with the MKS TS35
+
+## Pages
+
+**Getting started**
+
+- [[Installation]]: add the plugin to the grblHAL ESP32 project and build it
+- [[Board Map and Wiring]]: the DLC32 board map, toolsetter and cycle start input, beeper
+- [[Configuration]]: every option you can override in `my_machine.h`
+
+**Using the screen**
+
+- [[Jog and Probing]]: jogging, work zero, Z probe, toolsetter
+- [[Running Jobs]]: SD card files, the job screen, Frame
+- [[Touch Calibration]]
+- [[Network and WebUI]]
+
+**Help**
+
+- [[Troubleshooting]]
+- [[Development]]: code layout, adding screens, grblHAL event handling
+
+## License
+
+GPL v3, same as grblHAL.
+
+## Credits
+
+- Based on the MKS DLC32 firmware TFT integration
+- [LVGL](https://lvgl.io/) graphics library
+- [TFT_eSPI](https://github.com/Bodmer/TFT_eSPI) display driver
