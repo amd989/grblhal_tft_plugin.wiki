@@ -52,6 +52,29 @@ Defaults for the MKS DLC32 v2.0/v2.1 with the MKS TS35 display live in `tft_conf
 | `TFT_JOG_FEED_Z` | 300 | Z jog feed, mm/min |
 | `TFT_SPINDLE_RPM` | 10000 | Speed for the Spindle button (`M3 S...`) |
 
+## Resume from line
+
+| Define | Default | Notes |
+|---|---|---|
+| `TFT_RESUME_FILE` | `"/tft_resume.nc"` | Copy of the job written to the SD card |
+| `TFT_RESUME_DWELL` | 3 | Spindle spin-up dwell, s |
+| `TFT_RESUME_CLEARANCE` | 2.0 | Height above the cut to start the plunge from, mm |
+
+See [[Running Jobs]].
+
+## Macros
+
+| Define | Default |
+|---|---|
+| `TFT_MACRO_1` | `"Safe Z\|G53 G0 Z-1"` |
+| `TFT_MACRO_2` | `"Park\|G53 G0 Z-1\|G28"` |
+| `TFT_MACRO_3` | `"Change pos\|G53 G0 Z-1\|G30"` |
+| `TFT_MACRO_4` | `"Save park\|G28.1"` |
+| `TFT_MACRO_5` | `"Save change\|G30.1"` |
+| `TFT_MACRO_6` | `""` (hidden) |
+
+These are only the defaults for settings `$450`-`$455`. See [[Macros]].
+
 ## Probing
 
 | Define | Default | Notes |

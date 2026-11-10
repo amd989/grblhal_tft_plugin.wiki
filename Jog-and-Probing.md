@@ -46,9 +46,11 @@ Homing clears the reference. A failed probe, Stop or Reset drops the remaining s
 
 The panel shows the setter input live, the saved position and the active offset. Probing goes back to the touch plate input when it is done.
 
-### Typical tool change
+### Typical tool change by hand
 
 1. Home, Probe Z with the first tool, then Measure. This sets the reference.
 2. Run the first job.
 3. Change the bit, then Measure. The new offset is applied.
 4. Run the next job. Z0 on the work is unchanged.
+
+For M6 tool changes inside one file, see [[Tool Changes]].

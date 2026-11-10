@@ -7,8 +7,11 @@ A touchscreen user interface for [grblHAL](https://github.com/grblHAL) on the ES
 - Machine state with the alarm reason, work and machine position, Home, Unlock, Hold, Reset
 - Jogging, set work zero, go to zero, spindle on/off
 - Z probe with a touch plate, tool length measurement on a toolsetter
-- SD card file browser and job screen: progress, elapsed time, feed and spindle overrides, hold and stop
+- SD card file browser and job screen: progress, elapsed and remaining time, feed and spindle overrides, hold and stop
 - Frame: trace the outline of a file's X/Y moves before running it
+- Resume a job from a line, after a broken bit or a stop
+- Tool changes (M6): the screen asks for the next tool, with `$341=3` measuring it on the toolsetter
+- Six macro buttons, set with `$450`-`$455`
 - Wi-Fi or Ethernet status with the IP address on the main screen
 - Touch calibration (`$TFTCAL`), saved across resets, and a click on each touch
 
@@ -30,7 +33,9 @@ A touchscreen user interface for [grblHAL](https://github.com/grblHAL) on the ES
 **Using the screen**
 
 - [[Jog and Probing]]: jogging, work zero, Z probe, toolsetter
-- [[Running Jobs]]: SD card files, the job screen, Frame
+- [[Running Jobs]]: SD card files, the job screen, Frame, resume from line
+- [[Tool Changes]]: M6 prompt and toolsetter measurement
+- [[Macros]]
 - [[Touch Calibration]]
 - [[Network and WebUI]]
 

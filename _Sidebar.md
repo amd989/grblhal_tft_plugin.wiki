@@ -8,6 +8,8 @@
 **Using the screen**
 - [[Jog and Probing]]
 - [[Running Jobs]]
+- [[Tool Changes]]
+- [[Macros]]
 - [[Touch Calibration]]
 - [[Network and WebUI]]
 

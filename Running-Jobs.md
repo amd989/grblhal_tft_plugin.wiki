@@ -26,16 +26,39 @@ It reads the file for the X/Y extent of its moves and jogs around that rectangle
 
 Stop on the jog screen cancels the rest of the trace.
 
+## Resume from line
+
+**From line** on the confirm panel restarts a file partway through, for example after a broken bit or a stop. Z must be homed.
+
+1. It suggests the line that was moving when the last run of that file stopped (the job screen's line; in an arc it may be the line before).
+2. Adjust it with -100 / -10 / -1 / +1 / +10 / +100. Hold a button to repeat. Go back a few lines to recut a little before the break.
+3. Tap **Start**.
+
+Start reads the file up to that line for the modal state (units, G90/G91, work offset G54-G59.3, plane, feed, spindle and speed, coolant) and the position. It then writes `TFT_RESUME_FILE` (`/tft_resume.nc`) to the card, which:
+
+1. goes up to the Z home position (G53),
+2. moves over the start point,
+3. turns the spindle on and dwells `TFT_RESUME_DWELL` s,
+4. goes down to `TFT_RESUME_CLEARANCE` mm above the cut,
+5. goes to the cut at the file's plunge feed (the feed of its last Z-only G1, else its feed),
+6. continues with the file from that line.
+
+It runs that copy. The job screen shows the original name and line numbers.
+
+**Limits:** tool changes, G92 offsets and G43 tool offsets before the line are not replayed, and a file with relative moves (G91) is taken to have started at work zero. Set work zero and the tool length as they were before resuming.
+
+`examples/tft-test-resume.nc` tries it in the air: five squares with absolute moves and the spindle off. Set work zero well above the bed, run it, stop it partway, and resume it.
+
 ## Job screen
 
 The job screen opens by itself whenever a job starts, including one started from a host. It shows:
 
-- Progress, current line and elapsed time
+- Progress, current line, elapsed time and, after 15 s and 1%, the remaining time extrapolated from the bytes done so far
 - Feed and spindle override: -10%, back to 100%, +10%
 - **Hold / Resume**
 - **Stop** (tap twice): motion ramps down, spindle and coolant turn off, the job ends and the position is kept
 
-The screen tells a finished job from a stopped one.
+The screen tells a finished job from a stopped one. An M6 in the file pauses the job for a tool change, see [[Tool Changes]].
 
 ## Running alongside a host
 
