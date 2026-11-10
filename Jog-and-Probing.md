@@ -5,7 +5,7 @@
 - **Step jogging** of X, Y and Z in 0.1, 1, 10 or 100 mm steps. **Stop** cancels a jog.
 - **Zero XY**, **Zero Z**: set work zero at the current position (`G10 L20 P0`).
 - **Go XY0**, **Go Z0**: jog to work zero. Stop cancels it. Go XY0 does not lift Z first.
-- **Spindle**: tap twice to start at `TFT_SPINDLE_RPM`, once to stop.
+- **Spindle**: tap twice to start at `TFT_SPINDLE_RPM`, once to stop. In laser mode this is a **Laser** test fire button instead, see [[Laser Mode]].
 
 Jog feeds are `TFT_JOG_FEED` (X/Y) and `TFT_JOG_FEED_Z`. See [[Configuration]].
 

@@ -52,6 +52,16 @@ Defaults for the MKS DLC32 v2.0/v2.1 with the MKS TS35 display live in `tft_conf
 | `TFT_JOG_FEED_Z` | 300 | Z jog feed, mm/min |
 | `TFT_SPINDLE_RPM` | 10000 | Speed for the Spindle button (`M3 S...`) |
 
+## Laser
+
+| Define | Default | Notes |
+|---|---|---|
+| `TFT_LASER_TEST_POWER` | 1.0 | Laser button test fire power, % |
+| `TFT_LASER_TEST_MAX_MS` | 5000 | Longest test fire, ms |
+| `TFT_LASER_FRAME_POWER` | 1.0 | Frame power, %, 0 for laser off |
+
+Used only in laser mode (`$32=1`). See [[Laser Mode]].
+
 ## Resume from line
 
 | Define | Default | Notes |

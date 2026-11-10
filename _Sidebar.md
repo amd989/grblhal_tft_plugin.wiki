@@ -10,6 +10,7 @@
 - [[Running Jobs]]
 - [[Tool Changes]]
 - [[Macros]]
+- [[Laser Mode]]
 - [[Touch Calibration]]
 - [[Network and WebUI]]
 

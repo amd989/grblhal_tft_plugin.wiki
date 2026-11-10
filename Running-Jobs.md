@@ -24,7 +24,7 @@ It reads the file for the X/Y extent of its moves and jogs around that rectangle
 - Arcs count at their true extent.
 - G53, G92, G10, G28/G30 and probing lines are left out.
 
-Stop on the jog screen cancels the rest of the trace.
+Stop on the jog screen cancels the rest of the trace. In laser mode Frame can trace with the laser on at low power, see [[Laser Mode]].
 
 ## Resume from line
 
