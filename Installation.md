@@ -58,7 +58,7 @@ pio run -t upload && pio device monitor
 ## 6. Check that it loaded
 
 1. On boot the serial port prints `[TFT Plugin initialized]`.
-2. Send `$I`. The list should include `[PLUGIN:TFT UI v0.2]`.
+2. Send `$I`. The list should include `[PLUGIN:TFT UI v0.3]`.
 3. The display shows the boot screen, then the Jog tab after about 2 seconds.
 4. Each touch clicks the beeper, and the coordinates update as the machine moves.
 
