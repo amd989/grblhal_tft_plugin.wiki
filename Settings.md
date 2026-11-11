@@ -1,16 +1,22 @@
 # Settings
 
-The gear button at the top right of the main screen opens **Settings**.
+The **Tools** tab holds the spindle button and the screen settings.
+
+## Spindle
+
+**Spindle on** starts the spindle at `TFT_SPINDLE_RPM` after a confirmation (see [[Screen Layout]]). While it runs, one tap stops it, as does the spindle badge in the status bar. In laser mode this is a **Laser test** button instead, see [[Laser Mode]].
 
 ## Brightness
 
-Drag the slider to set the screen backlight, from 10% to 100%. The screen follows while you drag, and the value is saved when you let go. It never goes below 10%, so the screen stays readable.
+**-** and **+** set the backlight in 10% steps, from 10% to 100%. It never goes below 10%, so the screen stays readable.
 
-## Touch beep
+## Toggles
 
-**On** clicks the beeper on each touch, **Off** keeps touches silent. Builds made with `TFT_BEEP_ENABLE 0` have no beep code, and the screen says so.
+- **Touch beep on / off:** a click on each touch. Builds made with `TFT_BEEP_ENABLE 0` have no beep code.
+- **Confirm: tap twice / hold 1 s:** how spindle on, Stop and Reset are confirmed (`$458`).
+- **Show work pos / machine pos:** which position Jog and the status bar show.
 
-## Calibrate
+## Calibrate touch
 
 Opens the same touch calibration as `$TFTCAL`, see [[Touch Calibration]]. Only while the machine is idle or in alarm, as saving the calibration to flash pauses both cores.
 
@@ -22,16 +28,18 @@ Opens the same touch calibration as `$TFTCAL`, see [[Touch Calibration]]. Only w
 
 ## The settings behind it
 
-Brightness and beep are grblHAL settings, so you can also set them from any console (WebUI, CNCjs, serial), they appear in `$$`, and each board keeps its own:
+These are grblHAL settings, so you can also set them from any console (WebUI, CNCjs, serial), they appear in `$$`, and each board keeps its own:
 
 | Setting | Values | Default |
 |---|---|---|
 | `$456` | brightness, 10 to 100 (percent) | `TFT_BRIGHTNESS`, 100 |
 | `$457` | touch beep, 0 or 1 | 1 if `TFT_BEEP_ENABLE` |
+| `$458` | confirm by: 0 tapping twice, 1 holding 1 s | `TFT_CONFIRM_HOLD`, 0 |
 
 ```
 $456=60
 $457=0
+$458=1
 ```
 
 The screen picks up a change from a console by itself. `$RST=&` restores the defaults from [[Configuration]].

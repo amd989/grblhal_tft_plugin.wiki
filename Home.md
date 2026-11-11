@@ -4,8 +4,9 @@ A touchscreen user interface for [grblHAL](https://github.com/grblHAL) on the ES
 
 ## Features
 
-- Machine state with the alarm reason, work and machine position, Home, Unlock, Hold, Reset
-- Jogging, set work zero, go to zero, spindle on/off
+- A layout built around Jog: status bar, five tabs, and an action bar with Hold, Home, Unlock and Reset, see [[Screen Layout]]
+- Machine state with the alarm reason, work and machine position
+- Jogging with diagonals and continuous jog, set work zero by tapping a position, go to zero, spindle on/off
 - Z probe with a touch plate, tool length measurement on a toolsetter
 - SD card file browser and job screen: progress, elapsed and remaining time, feed and spindle overrides, hold and stop
 - Frame: trace the outline of a file's X/Y moves before running it
@@ -13,8 +14,8 @@ A touchscreen user interface for [grblHAL](https://github.com/grblHAL) on the ES
 - Tool changes (M6): the screen asks for the next tool, with `$341=3` measuring it on the toolsetter
 - Six macro buttons, set with `$450`-`$455`
 - CNC and laser: the same firmware adapts to laser mode (`$32=1`)
-- Wi-Fi or Ethernet status with the IP address on the main screen
-- Settings screen: brightness, touch beep, touch calibration, network and version info
+- Wi-Fi status in the status bar (struck through while down) and a badge while a PC talks to the machine
+- Tools tab: brightness, touch beep, how risky actions are confirmed, touch calibration, network and version info
 - Touch calibration (`$TFTCAL` or Settings), saved across resets, and a click on each touch
 
 ## Hardware
@@ -34,11 +35,12 @@ A touchscreen user interface for [grblHAL](https://github.com/grblHAL) on the ES
 
 **Using the screen**
 
+- [[Screen Layout]]: status bar, tabs, action bar, confirming risky actions
 - [[Jog and Probing]]: jogging, work zero, Z probe, toolsetter
 - [[Running Jobs]]: SD card files, the job screen, Frame, resume from line
 - [[Tool Changes]]: M6 prompt and toolsetter measurement
 - [[Macros]]
-- [[Settings]]: brightness (`$456`), touch beep (`$457`), calibration, info
+- [[Settings]]: the Tools tab, brightness (`$456`), touch beep (`$457`), confirm style (`$458`), calibration, info
 - [[Laser Mode]]: Laser button, framing with the laser, settings to check
 - [[Touch Calibration]]
 - [[Network and WebUI]]

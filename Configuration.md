@@ -13,9 +13,9 @@ Defaults for the MKS DLC32 v2.0/v2.1 with the MKS TS35 display live in `tft_conf
 | Define | Effect |
 |---|---|
 | `TFT_ENABLE` | Builds the plugin. Required. |
-| `SDCARD_ENABLE` | Enables the Files and job screens. |
+| `SDCARD_ENABLE` | Enables the Files tab and the job screen. |
 | `TOOLSETTER_ENABLE` | Toolsetter input on J2 pin 4 and the Tool setter panel. See [[Board Map and Wiring]]. |
-| `WIFI_ENABLE` / `ETHERNET_ENABLE` | Shows network status on the main screen. See [[Network and WebUI]]. |
+| `WIFI_ENABLE` / `ETHERNET_ENABLE` | Shows the Wi-Fi symbol and IP address in the status bar. See [[Network and WebUI]]. |
 
 ## Display
 
@@ -43,6 +43,7 @@ Defaults for the MKS DLC32 v2.0/v2.1 with the MKS TS35 display live in `tft_conf
 | `TFT_BEEP_MS` | 20 | Click length, ms |
 | `TFT_BEEP_PIN` | `I2SO(7)` | Shift register bit on the DLC32 |
 | `TFT_BRIGHTNESS` | 100 | Default backlight in percent, for `$456`. See [[Settings]] |
+| `TFT_CONFIRM_HOLD` | 0 | Default for `$458`: 0 tap twice, 1 hold 1 s. See [[Screen Layout]] |
 | `TFT_DEBUG` | 0 | Logs touches, clicks and commands as `[MSG:TFT ...]` |
 
 ## Jog
@@ -51,7 +52,9 @@ Defaults for the MKS DLC32 v2.0/v2.1 with the MKS TS35 display live in `tft_conf
 |---|---|---|
 | `TFT_JOG_FEED` | 1000 | X/Y jog feed, mm/min |
 | `TFT_JOG_FEED_Z` | 300 | Z jog feed, mm/min |
-| `TFT_SPINDLE_RPM` | 10000 | Speed for the Spindle button (`M3 S...`) |
+| `TFT_JOG_CONT_DISTANCE` | 1000 | Longest X/Y move of a Cont. jog, mm. It stops when you let go |
+| `TFT_JOG_CONT_DISTANCE_Z` | 200 | Longest Z move of a Cont. jog, mm |
+| `TFT_SPINDLE_RPM` | 10000 | Speed for Spindle on (`M3 S...`) |
 
 ## Laser
 

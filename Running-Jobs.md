@@ -2,17 +2,18 @@
 
 Needs `SDCARD_ENABLE` in `my_machine.h`.
 
-## Files screen
+## Files tab
 
-**Files** on the main screen lists folders and G-code files: `.nc`, `.ngc`, `.gcode`, `.tap`, `.txt` and the other extensions grblHAL's `$F` accepts.
+The **Files** tab lists folders and G-code files: `.nc`, `.ngc`, `.gcode`, `.tap`, `.txt` and the other extensions grblHAL's `$F` accepts.
 
 - Hidden files are left out.
 - Names longer than 40 characters are left out. grblHAL cannot run them.
-- Opening the screen mounts the card, so a card inserted after boot works too.
+- Opening the tab mounts the card, so a card inserted after boot works too.
+- The action bar is hidden here to give the list the full width.
 
 ## Starting a job
 
-Tap a file. A confirmation panel opens. Confirm to run it with `$F=<path>` from the current work zero. The machine must be idle.
+Tap a file. A panel opens with **Cancel**, **Frame**, **From line** and **Start**. **Start** runs it with `$F=<path>` from the current work zero. The machine must be idle.
 
 ## Frame
 
@@ -24,7 +25,7 @@ It reads the file for the X/Y extent of its moves and jogs around that rectangle
 - Arcs count at their true extent.
 - G53, G92, G10, G28/G30 and probing lines are left out.
 
-Stop on the jog screen cancels the rest of the trace. In laser mode Frame can trace with the laser on at low power, see [[Laser Mode]].
+While it moves, **Cancel** turns into a red **Stop** that cancels the rest of the trace. In laser mode Frame can trace with the laser on at low power, see [[Laser Mode]].
 
 ## Resume from line
 
@@ -53,10 +54,10 @@ It runs that copy. The job screen shows the original name and line numbers.
 
 The job screen opens by itself whenever a job starts, including one started from a host. It shows:
 
-- Progress, current line, elapsed time and, after 15 s and 1%, the remaining time extrapolated from the bytes done so far
-- Feed and spindle override: -10%, back to 100%, +10%
-- **Hold / Resume**
-- **Stop** (tap twice): motion ramps down, spindle and coolant turn off, the job ends and the position is kept
+- A progress bar along the top, the file name, current line, elapsed time and, after 15 s and 1%, the remaining time extrapolated from the bytes done so far
+- Feed and spindle override rows: **-** 10%, tap the value for 100%, **+** 10%
+- A large **Hold / Resume** button, which becomes **Done** when the job ends and returns to Jog
+- **Stop** (confirmed, see [[Screen Layout]]): motion ramps down, spindle and coolant turn off, the job ends and the position is kept
 
 The screen tells a finished job from a stopped one. An M6 in the file pauses the job for a tool change, see [[Tool Changes]].
 

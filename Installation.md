@@ -41,7 +41,7 @@ Edit `main/my_machine.h`:
 ```c
 #define BOARD_MY_MACHINE
 #define TFT_ENABLE 1
-#define SDCARD_ENABLE 1     // optional, for the Files and job screens
+#define SDCARD_ENABLE 1     // optional, for the Files tab and job screen
 ```
 
 The build stops with an error if `TFT_ENABLE` is used with the stock `BOARD_MKS_DLC32_V2P0` map.
@@ -59,7 +59,7 @@ pio run -t upload && pio device monitor
 
 1. On boot the serial port prints `[TFT Plugin initialized]`.
 2. Send `$I`. The list should include `[PLUGIN:TFT UI v0.2]`.
-3. The display shows the boot screen, then the main screen after about 2 seconds.
+3. The display shows the boot screen, then the Jog tab after about 2 seconds.
 4. Each touch clicks the beeper, and the coordinates update as the machine moves.
 
 If touches land in the wrong place, run [[Touch Calibration]]. For anything else, see [[Troubleshooting]].

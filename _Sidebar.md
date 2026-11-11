@@ -6,6 +6,7 @@
 - [[Configuration]]
 
 **Using the screen**
+- [[Screen Layout]]
 - [[Jog and Probing]]
 - [[Running Jobs]]
 - [[Tool Changes]]

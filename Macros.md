@@ -1,6 +1,6 @@
 # Macros
 
-**Macros** on the main screen has six buttons, set by settings `$450` to `$455`. Each setting is a label followed by G-code lines, separated by `|`:
+The **Macros** tab has six buttons, set by settings `$450` to `$455`. Each setting is a label followed by G-code lines, separated by `|`:
 
 ```
 $451=Park|G53 G0 Z-1|G28

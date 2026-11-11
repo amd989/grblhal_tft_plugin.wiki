@@ -2,7 +2,7 @@
 
 With a tool change mode set in `$341`, an M6 in a job stops it until the tool is changed.
 
-The job screen (or the main screen, for a job started from a host) shows `Change to T2, then Resume`. Change the bit and tap **Resume**: that acknowledges the tool change and the job continues. The touchscreen acts as the cycle start button, since there is no cycle start pin when J2 pin 4 is used for a toolsetter (see [[Board Map and Wiring]]).
+The status bar shows `Change to T2, then Resume` in orange, and Hold turns into an orange **Resume**. Change the bit and tap **Resume**: that acknowledges the tool change and the job continues. The touchscreen acts as the cycle start button, since there is no cycle start pin when J2 pin 4 is used for a toolsetter (see [[Board Map and Wiring]]).
 
 ## Measuring each tool on the toolsetter
 
